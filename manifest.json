@@ -1,0 +1,10 @@
+﻿{
+  "Name": "ShareExperience",
+  "Author": "Dave",
+  "Version": "0.0.7",
+  "Description": "Share experience from skills max level to skills not maxed. VPP support added.",
+  "UniqueID": "Dave.ShareExperience",
+  "EntryDll": "ShareExperience.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ ]
+}
